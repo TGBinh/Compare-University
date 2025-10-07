@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(call venv/Scripts/activate.bat)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
